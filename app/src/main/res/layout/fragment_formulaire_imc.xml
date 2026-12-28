@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fond">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnProfil"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:text="☰"
+                android:textColor="@color/texte"
+                android:textSize="24sp"
+                app:backgroundTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Calculer mon IMC"
+                android:textColor="@color/texte"
+                android:textSize="20sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔔"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Santé IMC"
+            android:textColor="@color/texte"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Renseignez vos informations pour obtenir votre indice de masse corporelle."
+            android:textColor="@color/texte_secondaire"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPoidsMoins"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_cercle"
+                android:text="-"
+                android:textColor="@color/texte"
+                android:textSize="22sp"
+                app:backgroundTint="@null" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:hint="Poids (kg)"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="@color/primaire"
+                app:hintTextColor="@color/primaire">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etPoids"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/texte"
+                    android:textSize="20sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/btnPoidsPlus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_cercle"
+                android:text="+"
+                android:textColor="@color/texte"
+                android:textSize="22sp"
+                app:backgroundTint="@null" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Date de naissance (JJ/MM/AAAA)"
+            android:textColor="@color/texte"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <Spinner
+                android:id="@+id/spJour"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_input" />
+
+            <Spinner
+                android:id="@+id/spMois"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_input" />
+
+            <Spinner
+                android:id="@+id/spAnnee"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_input" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnTailleMoins"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_cercle"
+                android:text="-"
+                android:textColor="@color/texte"
+                android:textSize="22sp"
+                app:backgroundTint="@null" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:hint="Taille (m)"
+                app:boxBackgroundMode="outline"
+                app:boxStrokeColor="@color/primaire"
+                app:hintTextColor="@color/primaire">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTaille"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"
+                    android:textColor="@color/texte"
+                    android:textSize="20sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/btnTaillePlus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_cercle"
+                android:text="+"
+                android:textColor="@color/texte"
+                android:textSize="22sp"
+                app:backgroundTint="@null" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Sexe de référence pour interpréter le résultat"
+            android:textColor="@color/texte"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgSexe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+
+            <RadioButton
+                android:id="@+id/rbFeminin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Féminin"
+                android:textColor="@color/texte"
+                android:textSize="17sp" />
+
+            <RadioButton
+                android:id="@+id/rbMasculin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Masculin"
+                android:textColor="@color/texte"
+                android:textSize="17sp" />
+
+            <RadioButton
+                android:id="@+id/rbNonRenseigne"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:checked="true"
+                android:text="Non renseigné"
+                android:textColor="@color/texte"
+                android:textSize="17sp" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/tvErreur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/alerte_texte" />
+
+        <Button
+            android:id="@+id/btnCalculer"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_bouton"
+            android:text="Calculer mon IMC"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            app:backgroundTint="@null" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:text="Santé IMC · Ne remplace pas un avis médical"
+            android:textColor="@color/texte_secondaire" />
+    </LinearLayout>
+</ScrollView>

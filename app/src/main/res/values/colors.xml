@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fond">#F7FAFA</color>
+    <color name="carte">#FFFFFF</color>
+    <color name="texte">#1A2B2E</color>
+    <color name="texte_secondaire">#6B7C80</color>
+    <color name="primaire">#0E9F8A</color>
+    <color name="primaire_clair">#E0F2EF</color>
+    <color name="bordure">#D9E6E3</color>
+    <color name="alerte_fond">#FDECEC</color>
+    <color name="alerte_texte">#B3261E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
